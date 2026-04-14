@@ -1,0 +1,179 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: 'Josefin Sans', sans-serif; */
+}
+.top{
+    height: 100vh;
+    width: 100%;
+    background: -webkit-repeating-linear-gradient(rgba(0, 0, 0, 0.8), rgba(0,0,0,0.8)),url(../img/complex-aerial-view-city.jpg);
+    background-size: cover;
+    background-position: center;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-right: 10%;
+    padding-left: 10%;
+}
+.logo{
+    color: white;
+    font-size: 50px;
+}
+span{
+    color: darkgoldenrod;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: darkgoldenrod;
+    transition: .3s;
+}
+nav ul li a:active{
+    color:azure
+}
+button{
+    /* border: 5px;
+    border-color: darkgoldenrod */
+    border: 2px solid darkgoldenrod;
+    /* border-color: darkgoldenrod; */
+    background:rgba(0,0,0,0.1);
+    padding: 12px 30px;
+    color: whitesmoke;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+button:hover{
+    cursor: pointer;
+    color: goldenrod;
+    transition: .4s;
+    background: white ;
+    transform: scale(1.1);
+}
+.fp{
+    color: white;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-top: 200px;
+    font-size: 50px;
+}
+.sp{
+    color: white;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-top: 10px;
+    font-size: 50px;
+}
+.tp{
+    color: whitesmoke;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-weight: lighter;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-top: 10px;
+    font-size: 50px;
+    font-size: 20px;
+    opacity: 0.5;
+}
+.parent{
+    border: none;
+    display: flex;
+    padding-top: 50px;
+}
+.box1{
+    width: 20%;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+    /* text-justify: center; */
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 120px;
+    padding-bottom: 150px;
+    font-weight: bold;
+    margin-left: 200px;
+    margin-right: 70px;
+    opacity: 1;
+}
+.box2{
+    width: 20%;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+    /* text-justify: center; */
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 120px;
+    margin-left: 0px;
+    margin-right: 70px;
+    opacity: 1;
+    padding-bottom: 150px;
+    font-weight: bold;
+}
+.box3{
+    width: 20%;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+    /* text-justify: center; */
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 120px;
+    margin-left: 0px;
+    margin-right: 70px;
+    opacity: 1;
+    padding-bottom: 150px;
+    font-weight: bold;
+}
+.box4{
+    width: 20%;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+    /* text-justify: center; */
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 120px;
+    margin-left: 0px;
+    margin-right: 70px;
+    padding-bottom: 150px;
+    opacity: 1;
+    font-weight: bold;
+}
+.box5{
+    width: 20%;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: white;
+    /* text-justify: center; */
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 120px;
+    margin-left: 0px;
+    margin-right: 200px;
+    padding-bottom: 150px;
+    opacity: 1;
+    font-weight: bold;
+}
+.material-icons{
+    color: goldenrod;
+}
